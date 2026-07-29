@@ -1,4 +1,4 @@
-# XRControllerInput
+# XRController
 
 <p align="center">
   <a href="README.md">
