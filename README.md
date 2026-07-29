@@ -9,7 +9,7 @@
   </a>
 </p>
 
-A small wrapper for reading VR controller input (Quest / Unity XR) directly from a native C++ Il2Cpp mod, using the [BNM](https://github.com/RedBrumbler/BNM-template) library.
+A small wrapper for reading VR controller input (Quest / Unity XR) directly from a native C++ Il2Cpp mod, using the [BNM](https://github.com/ByNameModding/BNM-Android) library.
 
 Why this exists: if you're modding a Unity Il2Cpp game and need to check whether the trigger is pressed, read the stick position, or fire off haptics — you'd normally have to reach into `UnityEngine.XR.InputDevices` through reflection every single time. This class does that lookup once and caches it.
 
