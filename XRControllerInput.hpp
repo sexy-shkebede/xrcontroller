@@ -9,13 +9,13 @@ using namespace BNM::Structures::Unity;
 
 namespace XR {
 
-    // То, что нам возвращает Unity из GetDeviceAtXRNode (InputDevice struct)
+    GetDeviceAtXRNode (InputDevice struct)
     struct DeviceHandle {
         BNM::Types::ulong m_DeviceId;
         BNM::Types::ulong deviceId;
     };
 
-    // Значения соответствуют UnityEngine.XR.XRNode (LeftHand = 4, RightHand = 5)
+    XRNode (LeftHand = 4, RightHand = 5)
     enum class Hand : int {
         Left  = 4,
         Right = 5
