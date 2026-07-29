@@ -39,7 +39,7 @@ ControllerInput::Vibrate(Hand::Right, 0.5f, 0.2f);
 ## Requirements
 
 - A project with [BNM](https://github.com/ByNameModding/BNM-Android) set up
-- A Unity Il2Cpp game with `UnityEngine.XR` suppor
+- A Unity Il2Cpp game with `UnityEngine.XR` support
 - Android NDK (usually building for Quest)
 
 ## Installation
