@@ -44,7 +44,7 @@ namespace XR {
         Primary2DAxis,
         Secondary2DAxis
     };
-
+// саламалекул
     class ControllerInput {
     public:
         static bool GetBool(BoolFeature feature, Hand hand);
