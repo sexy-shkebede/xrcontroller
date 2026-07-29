@@ -27,16 +27,12 @@
 
 using namespace XR;
 
-// Проверить, зажат ли триггер на правом контроллере
 bool pressed = ControllerInput::GetBool(BoolFeature::TriggerButton, Hand::Right);
 
-// Получить силу нажатия грипа на левом
 float grip = ControllerInput::GetFloat(FloatFeature::Grip, Hand::Left);
 
-// Куда наклонён стик
 Vector2 stick = ControllerInput::GetVector2(Vector2Feature::Primary2DAxis, Hand::Right);
 
-// Тряхнуть правый контроллер
 ControllerInput::Vibrate(Hand::Right, 0.5f, 0.2f);
 ```
 
