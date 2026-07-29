@@ -27,16 +27,12 @@ Why this exists: if you're modding a Unity Il2Cpp game and need to check whether
 
 using namespace XR;
 
-// Check if the right trigger is pressed
 bool pressed = ControllerInput::GetBool(BoolFeature::TriggerButton, Hand::Right);
 
-// Get grip pressure on the left controller
 float grip = ControllerInput::GetFloat(FloatFeature::Grip, Hand::Left);
 
-// Read stick position
 Vector2 stick = ControllerInput::GetVector2(Vector2Feature::Primary2DAxis, Hand::Right);
 
-// Vibrate the right controller
 ControllerInput::Vibrate(Hand::Right, 0.5f, 0.2f);
 ```
 
