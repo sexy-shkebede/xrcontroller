@@ -9,7 +9,7 @@
   </a>
 </p>
 
-Маленькая обёртка для чтения ввода с VR-контроллеров (Quest / Unity XR) прямо из нативного C++ мода на Il2Cpp, через библиотеку [BNM](https://github.com/RedBrumbler/BNM-template).
+Маленькая обёртка для чтения ввода с VR-контроллеров (Quest / Unity XR) прямо из нативного C++ мода на Il2Cpp, через библиотеку [BNM](https://github.com/ByNameModding/BNM-Android).
 
 Зачем это нужно: если ты пишешь мод для Unity-игры на Il2Cpp и хочешь узнать, нажат ли триггер, куда наклонён стик или потрясти контроллер — обычно приходится каждый раз вручную лезть в `UnityEngine.XR.InputDevices` через рефлексию. Этот класс делает это за тебя один раз и кэширует результат.
 
@@ -38,7 +38,7 @@ ControllerInput::Vibrate(Hand::Right, 0.5f, 0.2f);
 
 ## Требования
 
-- Проект с подключённой библиотекой [BNM](https://github.com/RedBrumbler/BNM-template)
+- Проект с подключённой библиотекой [BNM](https://github.com/ByNameModding/BNM-Android)
 - Il2Cpp-игра на Unity с поддержкой `UnityEngine.XR`
 - Android NDK (сборка обычно идёт под Quest)
 
